@@ -60,7 +60,7 @@ public class DefaultDatabaseProvider
         {
             connection = new SqlConnection(connectionString);
             connection.Open();
-            return new DefaultDatabase(connection, DefaultPeregrineConfig.SqlServer2012);
+            return new DefaultDatabase(connection, PeregrineConfig.SqlServer2012);
         }
         catch
         {
