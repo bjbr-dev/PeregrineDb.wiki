@@ -1,3 +1,38 @@
+# Available CRUD Methods
+
+## Count
+```csharp
+public static int Count<TEntity>(this IDbConnection connection, string conditions = null, object parameters = null, IDbTransaction transaction = null, IDialect dialect = null, int? commandTimeout = null)
+```
+
+Counts how many entities in the table match the conditions.
+
+:memo: Async version is available
+
+## Find
+
+## Get
+
+## GetRange
+
+## GetPage
+
+## GetAll
+
+## Insert
+
+## InsertRange
+
+## Update
+
+## UpdateRange
+
+## Delete
+
+## DeleteRange
+
+## DeleteAll
+
 - [Count](documentation/Count.md): Counts how many entities in the table match the conditions.
 - [Find](documentation/Get.md): Find an entity by it's id, or null.
 - [Get](documentation/Get.md): Get an entity by it's id, or throw an exception.
