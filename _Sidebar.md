@@ -1,10 +1,10 @@
 * Getting Started
 * CRUD Methods
     * [Creating](CRUD-Create-Methods)
-    * [Reading an Entity](documentation/ReadingOne.md)
-    * [Reading many Entities](documentation/ReadingMany.md)
-    * [Counting](documentation/Counting.md)
-    * [Updating](documentation/Updating.md)
-    * [Deleting](documentation/Deleting.md)
+    * [Reading an Entity](CRUD-Reading-One-Entity)
+    * [Reading many Entities](CRUD-Reading-Many-Entities)
+    * [Counting](CRUD-Counting)
+    * [Updating](CRUD-Updating)
+    * [Deleting](CRUD-Deleting)
 * Testing your code
 * Contributing
