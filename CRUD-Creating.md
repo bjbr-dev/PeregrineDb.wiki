@@ -1,8 +1,8 @@
 There are several overloads for inserting data:
 * [Insert](#Insert) - Insert an entity
-* [Insert<TPrimaryKey>](#InsertPrimaryKey) - Insert an entity and get back its primary key
+* [Insert&lt;TPrimaryKey&gt;](#InsertPrimaryKey) - Insert an entity and get back its primary key
 * [InsertRange](#InsertRange) - Efficiently insert many entities
-* [InsertRange](#InsertRangePrimaryKey) - insert many entities, and record their primary keys.
+* [InsertRange&lt;TPrimaryKey&gt;](#InsertRangePrimaryKey) - insert many entities, and record their primary keys.
 
 <a id="Insert"></a>
 # Insert
