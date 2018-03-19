@@ -1,1 +1,0 @@
-A summary of how to insert data using PeregrineDb
