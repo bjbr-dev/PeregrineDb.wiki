@@ -1,6 +1,6 @@
 * Getting Started
 * CRUD Methods
-    * [Creating](documentation/Creating.md)
+    * [Creating](CRUD-Create-Methods)
     * [Reading an Entity](documentation/ReadingOne.md)
     * [Reading many Entities](documentation/ReadingMany.md)
     * [Counting](documentation/Counting.md)
