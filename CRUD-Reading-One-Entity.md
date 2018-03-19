@@ -1,10 +1,10 @@
 There are several overloads for reading a single entity
 * [Find](#Find) - Find an entity by it's id, or null.
 * [Get](#Get) - Find an entity by it's id, or throw an exception.
-* [GetFirstOrDefault](#GetFirstOrDefault) - Find the first matching entity by some conditions, or null if none exist.
-* [GetFirst](#GetFirst) - Find the first matching entity by some conditions, or throw an exception if none exist.
-* [GetSingleOrDefault](#GetSingleOrDefault) - Find the only matching entity by some conditions, or null if it doesn't exist. Throws an exception if multiple are found.
-* [GetSingle](#GetSingle) - Find the only matching entity by some conditions, or throw an exception if none, or more than one, is found.
+* [GetFirstOrDefault](#GetFirstOrDefault) - Find the first matching entity by some conditions, or null.
+* [GetFirst](#GetFirst) - Find the first matching entity by some conditions, or throw an exception.
+* [GetSingleOrDefault](#GetSingleOrDefault) - Find the only matching entity by some conditions, or null.
+* [GetSingle](#GetSingle) - Find the only matching entity by some conditions, or throw an exception.
 
 <a id="Find"></a>
 # Find
