@@ -38,21 +38,17 @@ var numUsers = this.connection.Count<User>();
 // or
 numUsers = await this.connection.CountAsync<User>();
 ```
-
-<details>
-<summary>MS-SQL 2012 +</summary>
+##### MS-SQL 2012 +
 ```SQL
 SELECT COUNT(*)
 FROM [Users]
 ```
-</details>
-<details>
-<summary>PostgreSQL</summary>
+
+##### PostgreSQL
 ```SQL
 SELECT COUNT(*)
 FROM Users
 ```
-</details>
 
 
 #### Get the number of users over 18 years old
