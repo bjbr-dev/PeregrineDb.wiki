@@ -1,4 +1,5 @@
 * Getting Started
+    * [Installing and using](Home)
 * CRUD Methods
     * [Creating](CRUD-Creating)
     * [Counting](CRUD-Counting)
