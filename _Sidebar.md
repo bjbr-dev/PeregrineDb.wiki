@@ -9,4 +9,5 @@
     * [Updating](CRUD-Updating)
     * [Deleting](CRUD-Deleting)
 * [Testing your code](Test-helpers)
+    * DataWiper
 * [Contributing](Contributing)
