@@ -32,72 +32,59 @@ public class UserEntity
 ```
 
 #### Get the total number of users
-
 ```csharp
-var numUsers = this.connection.Count<User>();
+var numUsers = database.Count<User>();
 // or
-numUsers = await this.connection.CountAsync<User>();
+numUsers = await database.CountAsync<User>();
 ```
-##### MS-SQL 2012 +
+MS-SQL 2012 +
 ```SQL
 SELECT COUNT(*)
 FROM [Users]
 ```
 
-##### PostgreSQL
+PostgreSQL
 ```SQL
 SELECT COUNT(*)
-FROM Users
+FROM user
 ```
-
 
 #### Get the number of users over 18 years old
-
 ```csharp
-var numUsers = this.connection.Count<User>("WHERE Age > @MinAge", new { MinAge = 18 });
+var numUsers = database.Count<User>("WHERE Age > @MinAge", new { MinAge = 18 });
 // or
-numUsers = await this.connection.CountAsync<User>("WHERE Age > @MinAge", new { MinAge = 18 });
+numUsers = await database.CountAsync<User>("WHERE Age > @MinAge", new { MinAge = 18 });
 ```
-
-<details>
-<summary>MS-SQL 2012 +</summary>
+MS-SQL 2012 +
 ```SQL
 SELECT COUNT(*)
 FROM [Users]
 WHERE Age > @MinAge
 ```
-</details>
-<details>
-<summary>PostgreSQL</summary>
+
+PostgreSQL
 ```SQL
 SELECT COUNT(*)
-FROM Users
-WHERE Age > @MinAge
+FROM user
+WHERE age > @MinAge
 ```
-</details>
-
 
 #### Get the number of users without a known name who are 18 years old
-
 ```csharp
-var numUsers = this.connection.Count<User>(new { Name = (string)null, Age = 18 });
+var numUsers = database.Count<User>(new { Name = (string)null, Age = 18 });
 // or
-var numUsers = await this.connection.CountAsync<User>(new { Name = (string)null, Age = 18 });
+var numUsers = await database.CountAsync<User>(new { Name = (string)null, Age = 18 });
 ```
-
-<details>
-<summary>MS-SQL 2012 +</summary>
+MS-SQL 2012 +
 ```SQL
 SELECT COUNT(*)
 FROM [Users]
 WHERE [Name] IS NULL AND [Age] = @Age
 ```
-</details>
-<details>
-<summary>PostgreSQL</summary>
+
+PostgreSQL
 ```SQL
 SELECT COUNT(*)
-FROM Users
-WHERE Name IS NULL AND Age = @Age
+FROM user
+WHERE name IS NULL AND age = @Age
 ```
-</details>
