@@ -11,12 +11,21 @@ There are several overloads for reading a single entity
 ```csharp
 // Synchronous
 TEntity Find<TEntity>(object id, int? commandTimeout = null);
+
+// Asynchronous
+Task<TEntity> FindAsync<TEntity>(object id, int? commandTimeout = null, CancellationToken cancellationToken = default);
 ```
 Find an entity by it's id, or null if it doesn't exist. The type of the id should match the type of the primary key of the `TEntity` - e.g. if the primary key is a int, then the id should also be an int. If the primary key is a composite key, then the id should be an object which has the properties of the composite key.
 
+<a id="Get"></a>
+# Get
 ```csharp
 // Synchronous
 TEntity Get<TEntity>(object id, int? commandTimeout = null)
+    where TEntity : class;
+
+// Asynchronous
+Task<TEntity> GetAsync<TEntity>(object id, int? commandTimeout = null, CancellationToken cancellationToken = default)
     where TEntity : class;
 ```
 
