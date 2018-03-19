@@ -1,5 +1,5 @@
 * CRUD Methods
-* * [Count](documentation/Count.md): Counts how many entities in the table match the conditions.
+    * [Count](documentation/Count.md): Counts how many entities in the table match the conditions.
 * * [Find](documentation/Get.md): Find an entity by it's id, or null.
 * * [Get](documentation/Get.md): Get an entity by it's id, or throw an exception.
 * * [GetRange](documentation/Get.md#GetRange): Gets all the entities in the table which match the conditions.
