@@ -1,22 +1,23 @@
-# Counting entities
+You can count how many entities match the search conditions by calling the `Count` method. 
+When `conditions` is null, then it returns how many entities are in the table. Otherwise, conditions should begin with a `WHERE` clause.
 
 ```csharp
-public static int Count<TEntity>(this IDbConnection connection, string conditions = null, object parameters = null, IDbTransaction transaction = null, IDialect dialect = null, int? commandTimeout = null)
+// Synchronous
+int Count<TEntity>(string conditions = null, object parameters = null, int? commandTimeout = null);
+
+// Asynchronous
+Task<int> CountAsync<TEntity>(string conditions = null, object parameters = null, int? commandTimeout = null, CancellationToken cancellationToken = default);
 ```
 
-Counts how many entities in the table match the conditions.
-
-:memo: Async version is available
+For convenience, there is an overload which generates the `WHERE` clause for you, when you are looking for an equality match. All properties defined on the conditions object will be combined with an AND clause. If the value of a property is *null* then the SQL generated will check for `IS NULL`.
 
 ```csharp
-public static int Count<TEntity>(this IDbConnection connection, object conditions, IDbTransaction transaction = null, IDialect dialect = null, int? commandTimeout = null)
+// Synchronous
+int Count<TEntity>(object conditions, int? commandTimeout = null);
+
+// Asynchronous
+Task<int> CountAsync<TEntity>(object conditions, int? commandTimeout = null, CancellationToken cancellationToken = default);
 ```
-
-Counts how many entities in the table match the conditions. The conditions should be an anonymous object whose properties match those of TEntity. 
-All properties defined on the conditions will be combined with an AND clause. If the value of a property is *null* then the SQL generated will check for `IS NULL`.
-
-:memo: Async version is available
-
 
 ### Examples
 Given the POCO class:
